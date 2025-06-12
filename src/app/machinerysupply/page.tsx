@@ -7,14 +7,10 @@ export default function page() {
       {
         constructionmetions.map((material) => (
           <div
-         
-          className=' h-[25rem] relative flex flex-col justify-end   overflow-hidden rounded-xl border shadow-md' key={material.id}>
+            className=' h-[25rem]  w-auto relative flex flex-col justify-end   ' key={material.id}>
             <h2 className=' mx-6 mb-10 text-2xl z-10 font-medium underline text-center '>{material.name}</h2>
-            <img 
-             style={{
-              maskImage: `linear-gradient(to top, transparent, black 60%)`,
-            }}
-            className=' w-full h-full absolute top-0 left-0 object-cover' src={material.image} alt={material.name} />
+            <img
+              className=' w-full h-full absolute top-0 left-0 object-cover' src={material.image} alt={material.name} />
           </div>
         ))
       }

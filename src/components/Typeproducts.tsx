@@ -28,7 +28,7 @@ export default function Typeproducts() {
                     </div>
                     <div className='  bottom-0 z-30 p-7 flex flex-col gap-4 h-full  '>
                         <h1 className=' text-black font-bold text-xl'>Construction Material Supply                        </h1>
-                        <p className=' text-black '>Delivering high-quality materials for every stage of your construction journey, from foundation to finish.</p>
+                        <p className=' text-black '>Delivering high-quality basalt stone for every stage of your construction journey — from foundation to finish.</p>
                     <GradientFillButton href='/constructionmaterial'></GradientFillButton>
                     </div>
 
@@ -36,7 +36,7 @@ export default function Typeproducts() {
                 <div className=' border bg-white  rounded-3xl shadow-md'>
                     <div className='h-[25rem] border overflow-hidden shadow-lg  relative rounded-3xl '>
                         <img
-                            src='/jcb-backhoe-loader-seal-set-500x500.png'
+                            src='/WhatsApp Image 2025-06-12 at 8.06.16 PM.jpeg'
                             alt='dust'
                             height={1000}
                             width={1000}
@@ -44,9 +44,9 @@ export default function Typeproducts() {
                         />
                     </div>
                     <div className=' z-30 p-7 flex flex-col gap-4 h-full'>
-                        <h1 className=' text-black font-bold text-xl'>Machinery Supply
+                        <h1 className=' text-black font-bold text-xl'>Road Connectivity Solutions
                         </h1>
-                        <p className=' text-black'>Providing advanced machinery to ensure efficiency and precision in every project.
+                        <p className=' text-black'>Empowering infrastructure with reliable materials and expertise for building strong, long-lasting roads that connect communities and drive progress.
                         </p>
                     <GradientFillButton href='/machinerysupply'></GradientFillButton>
                     </div>
@@ -56,7 +56,7 @@ export default function Typeproducts() {
                     <div className='h-[25rem] border overflow-hidden shadow-lg  relative rounded-3xl '>
 
                         <img
-                            src='/12PM-WIRE-WED-27062019-SK.jpg'
+                            src='/product-jpeg-1000x1000.webp'
                             alt='dust'
                             height={1000}
                             width={1000}
@@ -64,8 +64,9 @@ export default function Typeproducts() {
                         />
                     </div>
                     <div className='  bottom-0 z-30 p-7 '>
-                        <h1 className=' text-black font-bold text-xl'>Manpower Supply                        </h1>
-                        <p className=' text-black mt-3'>Empowering your projects with skilled and reliable professionals to bring your vision to life.</p>
+                        <h1 className=' text-black font-bold text-xl'>RMC Plant Setup
+                       </h1>
+                        <p className=' text-black mt-3'>Providing end-to-end solutions for setting up Ready-Mix Concrete plants — from planning and equipment to seamless installation — ensuring quality, consistency, and efficiency in every pour.</p>
                     </div>
                 </div>
             </div>

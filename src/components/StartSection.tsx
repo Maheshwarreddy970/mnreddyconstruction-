@@ -9,11 +9,10 @@ export const TextTicker = () => {
                     Our Legacy of Excellence
                 </p>
                 <p className=' lg:text-center text-lg  text-black z-10 relative '>
-                    MN REDDY Construction  has been a trusted name in infrastructure and construction management for over two decades. Recognizing the challenges faced by construction companies—delays in material delivery, quality issues, and manpower shortages—MN Reddy took the initiative to bridge these gaps.
+For over two decades, MN Reddy Construction has been a trusted leader in infrastructure and construction management, specializing in road development and connectivity projects. Addressing critical industry challenges such as delays in material delivery and quality inconsistencies, MN Reddy has pioneered innovative solutions to ensure seamless project execution.
                 </p>
                 <p className=' lg:text-center text-lg  text-black z-10 relative '>
-                    With a mission to ensure that projects are completed on time with the highest standards of quality, MNRIL provides seamless solutions in construction materials, machinery, and manpower. Our unwavering commitment to timely delivery and strong client relationships has earned us a stellar reputation in the construction industry.
-
+With a mission to deliver superior industrial and infrastructure projects on time, MNRIL provides integrated solutions in construction materials and advanced machinery. Our steadfast commitment to quality, cutting-edge technology, and strong client relationships has solidified our reputation as a premier partner in the construction industry, driving excellence in road infrastructure and connectivity.
                 </p>
                 <div className=" grid grid-cols-2  lg:grid-cols-3 mx-auto gap-4 lg:gap-44 text-black">
                     <AnimatedCounter sign={"+"} subheading={"Projects Completed"} to={150} from={0} /> {/* use direction param for "up" or "down" */}
@@ -24,18 +23,18 @@ export const TextTicker = () => {
                     <div className=" flex p-5 border shadow-lg border-black rounded-full gap-4 ">
                         <Check className=" bg-black rounded-full text-white p-1" />
                         <p className=" z-20 text-sm lg:text-lg ">
-                            Always building quality industrial
+                            Raising the bar in infrastructure quality and efficiency.
                         </p>
                     </div>
                     <div className=" flex p-5 border shadow-lg border-black rounded-full gap-4 ">
                         <Check className=" bg-black rounded-full text-white p-1" />
                         <p className=" z-20 text-sm lg:text-lg ">
-                            Best manufacturing service provider                        </p>
+                            Driving the future of construction—stronger, smarter, and sustainable.                       </p>
                     </div>
                     <div className=" flex p-5 border shadow-lg border-black rounded-full gap-4 ">
                         <Check className=" bg-black rounded-full text-white p-1" />
-                        <p className=" z-20 text-sm lg:text- ">
-                            Experienced trusted contractor
+                        <p className=" z-20 text-sm lg:text-lg ">
+                            Backed by experience, trusted for excellence in construction.
                         </p>
                     </div>
                 </div>

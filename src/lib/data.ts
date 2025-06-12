@@ -10,8 +10,8 @@ export const constructionmeterials = [
 ]
 
 export const constructionmetions=[
-    { id: 4, name: "Truck", image: "/tata-signa-4825-tk-11573.jpg" },
-    { id: 1, name: "JCB", image: "/Picsart_24-12-12_11-27-38-720.jpg" },
-    { id: 2, name: "Tractor", image: "/Picsart_24-12-12_11-28-08-129.jpg" },
-    { id: 3, name: "Dozer", image: "/Picsart_24-12-12_11-29-06-677.jpg" },
+    { id: 4, name: "", image: "/WhatsApp Image 2025-06-12 at 8.06.16 PM.jpeg" },
+    { id: 1, name: "", image: "/WhatsApp Image 2025-06-12 at 8.06.17 PM (1).jpeg" },
+    { id: 2, name: "", image: "/WhatsApp Image 2025-06-12 at 8.06.18 PM (1).jpeg" },
+    { id: 3, name: "", image: "/WhatsApp Image 2025-06-12 at 8.06.17 PM (2).jpeg" },
 ]
